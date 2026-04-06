@@ -20,6 +20,21 @@ Claude Code Architecture Atlas is an interactive visualization tool for understa
 - **MCP Integration**: Connect external tools via Model Context Protocol
 - **Context Management**: Multi-layer optimization (compact, microCompact, snip)
 
+### Screenshots / 功能截图
+
+| Feature | Description | Screenshot |
+|---------|-------------|------------|
+| **Home** | Project overview with quick navigation | ![Home](./images/home.png) |
+| **Module Explorer** | Browse and explore Claude Code modules | ![Module Explorer](./images/module-explorer.png) |
+| **Module Detail** | View detailed module information and dependencies | ![Module Detail](./images/module-detail.png) |
+| **Pattern Map** | Visualize design patterns and architectural patterns | ![Pattern Map](./images/pattern-map.png) |
+| **Lineage Map** | Track module lineage and inheritance relationships | ![Lineage Map](./images/lineage-map.png) |
+| **Data Flow** | Analyze data flow between components | ![Data Flow](./images/data-flow.png) |
+| **Agent Framework** | Explore multi-agent system architecture | ![Agent Framework](./images/agent-framework.png) |
+| **Knowledge Base** | Search and browse knowledge base | ![Knowledge Base](./images/knowledge-base.png) |
+| **File Browser** | Browse source code files directly | ![File Browser](./images/file-browser.png) |
+| **Doc Browser** | Read architecture documentation inline | ![Doc Browser](./images/doc-browser.png) |
+
 ### Tech Stack
 
 | Component | Technology | Purpose |
