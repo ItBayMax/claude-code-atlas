@@ -1,5 +1,5 @@
 # src
-src
+#src
 
 # 排除 visualizer 下的 src（使用否定模式）
 !visualizer/src/
