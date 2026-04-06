@@ -84,8 +84,12 @@ cd visualizer
 # Build and run
 docker build -t claude-code-visualizer:latest .
 docker run -d -p 8080:80 \
-  -v $(pwd)/data:/app/data \
-  -v $(pwd)/config:/app/config \
+  -e TZ=Asia/Shanghai \
+  -e NODE_ENV=production \
+  -e PORT=3001 \
+  -e DEFAULT_SRC_ROOT=/app/src \
+  -e DEFAULT_DOC_ROOT=/app/doc \
+  -e CORS_ORIGIN=* \
   -v /path/to/claude-code/src:/app/src:ro \
   -v /path/to/claude-code/doc:/app/doc:ro \
   --name claude-code-visualizer \
@@ -101,8 +105,6 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./data:/app/data
-      - ./config:/app/config
       - /path/to/claude-code/src:/app/src:ro
       - /path/to/claude-code/doc:/app/doc:ro
     restart: unless-stopped
@@ -186,8 +188,12 @@ docker build -t claude-code-visualizer:latest .
 
 # 运行容器
 docker run -d -p 8080:80 \
-  -v $(pwd)/data:/app/data \
-  -v $(pwd)/config:/app/config \
+  -e TZ=Asia/Shanghai \
+  -e NODE_ENV=production \
+  -e PORT=3001 \
+  -e DEFAULT_SRC_ROOT=/app/src \
+  -e DEFAULT_DOC_ROOT=/app/doc \
+  -e CORS_ORIGIN=* \
   -v /path/to/claude-code/src:/app/src:ro \
   -v /path/to/claude-code/doc:/app/doc:ro \
   --name claude-code-visualizer \
@@ -203,8 +209,6 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./data:/app/data
-      - ./config:/app/config
       - /path/to/claude-code/src:/app/src:ro
       - /path/to/claude-code/doc:/app/doc:ro
     restart: unless-stopped
@@ -214,8 +218,6 @@ services:
 
 | 主机目录 | 容器目录 | 说明 |
 |---------|---------|------|
-| `./data` | `/app/data` | 可视化数据存储 |
-| `./config` | `/app/config` | 配置文件 |
 | `/path/to/claude-code/src` | `/app/src` | Claude Code 源码（只读） |
 | `/path/to/claude-code/doc` | `/app/doc` | Claude Code 文档（只读） |
 
